@@ -13,7 +13,8 @@ make html
 ```
 Now examine the html pages to be sure they look like what you were hoping for and correct any strange indentation errors that sphinx complained about.  (hint: three spaces is often the right answer)
 
-## Setting up and contributing to the code base (more details should probably be added to this to make it more beginner friendly)
+## Setting up and contributing to the code base 
+(more details should probably be added to this to make it more beginner friendly)
 * Fork the project.  
 * Git clone your fork of the project
 * Set https://github.com/TutteInstitute/thisnotthat as the upstream repo
